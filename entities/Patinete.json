@@ -1,0 +1,51 @@
+{
+  "name": "Patinete",
+  "type": "object",
+  "properties": {
+    "codigo": {
+      "type": "string",
+      "description": "C\u00f3digo \u00fanico do patinete"
+    },
+    "operadora": {
+      "type": "string",
+      "enum": [
+        "Lime",
+        "Grin",
+        "Yellow",
+        "Tembici"
+      ],
+      "description": "Operadora do patinete"
+    },
+    "latitude": {
+      "type": "number",
+      "description": "Latitude atual"
+    },
+    "longitude": {
+      "type": "number",
+      "description": "Longitude atual"
+    },
+    "bateria": {
+      "type": "number",
+      "description": "N\u00edvel de bateria (0-100%)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "disponivel",
+        "em_uso",
+        "manutencao",
+        "baixa_bateria"
+      ],
+      "default": "disponivel"
+    },
+    "preco_desbloqueio": {
+      "type": "number",
+      "default": 3.0
+    },
+    "preco_por_minuto": {
+      "type": "number",
+      "default": 0.5
+    }
+  },
+  "required": []
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Rota",
+  "type": "object",
+  "properties": {
+    "codigo": {
+      "type": "string",
+      "description": "C\u00f3digo da rota (ex: 101)"
+    },
+    "nome": {
+      "type": "string",
+      "description": "Nome descritivo da rota"
+    },
+    "origem": {
+      "type": "string"
+    },
+    "destino": {
+      "type": "string"
+    },
+    "distancia_km": {
+      "type": "number"
+    },
+    "tempo_medio_viagem": {
+      "type": "number",
+      "description": "Tempo m\u00e9dio em minutos"
+    },
+    "frequencia_minutos": {
+      "type": "number",
+      "description": "Intervalo entre \u00f4nibus"
+    },
+    "veiculos_ativos": {
+      "type": "number",
+      "description": "N\u00famero de ve\u00edculos operando"
+    },
+    "passageiros_dia": {
+      "type": "number",
+      "description": "M\u00e9dia de passageiros por dia"
+    },
+    "horario_pico_manha": {
+      "type": "string",
+      "description": "Hor\u00e1rio de pico manh\u00e3 (ex: 07:00-09:00)"
+    },
+    "horario_pico_tarde": {
+      "type": "string",
+      "description": "Hor\u00e1rio de pico tarde (ex: 17:00-19:00)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "operando",
+        "interrompida",
+        "manutencao"
+      ],
+      "default": "operando"
+    }
+  },
+  "required": []
+}

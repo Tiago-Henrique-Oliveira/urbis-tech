@@ -1,0 +1,43 @@
+{
+    "name": "PontoParada",
+    "type": "object",
+    "properties": {
+        "nome": {
+            "type": "string",
+            "description": "Nome do ponto de parada"
+        },
+        "codigo": {
+            "type": "string",
+            "description": "C\u00f3digo \u00fanico do ponto"
+        },
+        "endereco": {
+            "type": "string"
+        },
+        "latitude": {
+            "type": "number"
+        },
+        "longitude": {
+            "type": "number"
+        },
+        "rotas": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "description": "Rotas que passam por este ponto"
+        },
+        "acessibilidade": {
+            "type": "boolean",
+            "description": "Se possui acessibilidade"
+        },
+        "cobertura": {
+            "type": "boolean",
+            "description": "Se possui cobertura"
+        },
+        "iluminacao": {
+            "type": "boolean",
+            "description": "Se possui ilumina\u00e7\u00e3o adequada"
+        }
+    },
+    "required": []
+}

@@ -1,0 +1,38 @@
+{
+    "name": "NotificacaoUsuario",
+    "type": "object",
+    "properties": {
+        "usuario_email": {
+            "type": "string",
+            "description": "Email do usu\u00e1rio que receber\u00e1 a notifica\u00e7\u00e3o"
+    },
+    "titulo": {
+      "type": "string"
+    },
+    "mensagem": {
+      "type": "string"
+    },
+    "tipo": {
+      "type": "string",
+      "enum": [
+        "info",
+        "alerta",
+        "urgente"
+      ],
+      "default": "info"
+    },
+    "lida": {
+      "type": "boolean",
+      "default": false
+    },
+    "rota_relacionada": {
+      "type": "string",
+      "description": "Rota relacionada \u00e0 notifica\u00e7\u00e3o"
+    },
+    "link_acao": {
+      "type": "string",
+      "description": "Link para a\u00e7\u00e3o relacionada"
+    }
+  },
+  "required": []
+}

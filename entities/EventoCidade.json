@@ -1,0 +1,40 @@
+{
+    "name": "EventoCidade",
+    "type": "object",
+    "properties": {
+        "nome": {
+            "type": "string",
+            "description": "Nome do evento que pode impactar demanda"
+        },
+        "local": {
+            "type": "string"
+        },
+        "data_inicio": {
+            "type": "string",
+            "format": "date-time"
+        },
+        "data_fim": {
+            "type": "string",
+            "format": "date-time"
+        },
+        "publico_estimado": {
+            "type": "number"
+        },
+        "impacto_demanda": {
+            "type": "string",
+            "enum": [
+                "baixo",
+                "medio",
+                "alto",
+                "critico"
+            ]
+        },
+        "rotas_afetadas": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            }
+        }
+    },
+    "required": []
+}

@@ -1,0 +1,46 @@
+{
+    "name": "KPI",
+    "type": "object",
+    "properties": {
+        "nome": {
+            "type": "string",
+            "description": "Nome do indicador"
+        },
+        "valor_atual": {
+            "type": "number",
+            "description": "Valor atual do KPI"
+        },
+        "valor_meta": {
+            "type": "number",
+            "description": "Meta a ser atingida"
+        },
+        "unidade": {
+            "type": "string",
+            "description": "Unidade de medida (%, km, R$, etc)"
+        },
+        "categoria": {
+            "type": "string",
+            "enum": [
+                "operacional",
+                "financeiro",
+                "sustentabilidade",
+                "satisfacao"
+            ],
+            "description": "Categoria do KPI"
+        },
+        "tendencia": {
+            "type": "string",
+            "enum": [
+                "subindo",
+                "descendo",
+                "estavel"
+            ],
+            "description": "Tend\u00eancia do indicador"
+        },
+        "periodo": {
+            "type": "string",
+            "description": "Per\u00edodo de refer\u00eancia"
+        }
+    },
+    "required": []
+}

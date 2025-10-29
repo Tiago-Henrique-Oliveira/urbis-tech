@@ -1,0 +1,91 @@
+{
+  "name": "SolicitacaoOperacional",
+  "type": "object",
+  "properties": {
+    "tipo": {
+      "type": "string",
+      "enum": [
+        "adicionar_veiculo",
+        "realocar_veiculo",
+        "manutencao_urgente",
+        "ajuste_frequencia",
+        "outro"
+      ],
+      "description": "Tipo de solicita\u00e7\u00e3o"
+    },
+    "prioridade": {
+      "type": "string",
+      "enum": [
+        "baixa",
+        "media",
+        "alta",
+        "critica"
+      ],
+      "default": "media"
+    },
+    "titulo": {
+      "type": "string",
+      "description": "T\u00edtulo da solicita\u00e7\u00e3o"
+    },
+    "descricao": {
+      "type": "string",
+      "description": "Descri\u00e7\u00e3o detalhada da necessidade"
+    },
+    "justificativa_ia": {
+      "type": "string",
+      "description": "Justificativa t\u00e9cnica da IA"
+    },
+    "rota_id": {
+      "type": "string",
+      "description": "Rota relacionada"
+    },
+    "veiculo_id": {
+      "type": "string",
+      "description": "Ve\u00edculo relacionado (se aplic\u00e1vel)"
+    },
+    "dados_suporte": {
+      "type": "object",
+      "description": "Dados que suportam a decis\u00e3o (lota\u00e7\u00e3o, demanda, etc)"
+    },
+    "impacto_estimado": {
+      "type": "string",
+      "description": "Impacto esperado se aprovado"
+    },
+    "custo_estimado": {
+      "type": "number",
+      "description": "Custo estimado da opera\u00e7\u00e3o"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pendente",
+        "aprovado",
+        "rejeitado",
+        "implementado"
+      ],
+      "default": "pendente"
+    },
+    "solicitado_por": {
+      "type": "string",
+      "description": "Quem solicitou (IA ou usu\u00e1rio)"
+    },
+    "aprovado_por": {
+      "type": "string",
+      "description": "Email do gestor que aprovou/rejeitou"
+    },
+    "data_decisao": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Quando foi aprovado/rejeitado"
+    },
+    "observacoes_gestor": {
+      "type": "string",
+      "description": "Observa\u00e7\u00f5es do gestor na decis\u00e3o"
+    },
+    "nivel_confianca_ia": {
+      "type": "number",
+      "description": "N\u00edvel de confian\u00e7a da IA (0-100)"
+    }
+  },
+  "required": []
+}
